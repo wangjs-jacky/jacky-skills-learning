@@ -1,0 +1,153 @@
+---
+description: Claude Code Skills 学习与开发指南
+alwaysApply: true
+---
+
+# Claude Code Skills 学习指南
+
+## 🎯 项目目标
+
+**本项目旨在帮助开发者快速掌握 Skills 的核心能力。**
+
+通过系统化的学习和实践，让你能够：
+- ✅ 理解 Skills 的工作原理和核心概念
+- ✅ 熟练使用现有 Skills 提升开发效率
+- ✅ 创建自己的 Skills 来定制 AI 助手
+- ✅ 掌握 Skills 的最佳实践和优化技巧
+
+---
+
+## 🎯 小白入门：什么是 Skills？
+
+### 简单理解
+想象一下：
+- **AI 助手** = 一个聪明的助手，但知识面有限
+- **Skills** = 给这个助手安装的"技能包"，让它学会做特定的事情
+
+就像给手机安装 App 一样，Skills 是给 AI 安装的"能力包"。
+
+### 举个例子 🌰
+
+**没有 Skill 的情况：**
+- 你问："帮我创建一个 React 组件"
+- AI：可以，但可能不够专业，不知道你们项目的具体规范
+
+**有了 Skill 的情况：**
+- 你问："帮我创建一个 React 组件"
+- AI：自动读取了 `react-patterns` skill，知道你们项目要求：
+  - 使用函数式组件
+  - 必须用 TypeScript
+  - 组件要放在 `src/components/` 目录
+  - 样式文件要 colocate（放在组件旁边）
+
+### Skills 的作用
+
+1. **教 AI 做事**：告诉 AI 在特定场景下应该怎么做
+2. **统一标准**：确保 AI 按照你的项目规范来工作
+3. **提高效率**：不用每次都重复说明规则，AI 自动知道
+
+### Skills 长什么样？
+
+Skills 就是一个特殊的 Markdown 文件（`SKILL.md`），里面写着：
+- 📝 什么时候用这个 skill（触发条件）
+- 📖 具体怎么做（操作指南）
+- 💡 最佳实践和示例代码
+
+## Skills 概述
+
+Skills 是扩展 AI 助手能力的专门化知识、工作流或工具集成。它们提供：
+- **专门化能力**：针对特定领域的知识和工具
+- **可重用性**：可以在不同项目中复用
+- **结构化知识**：以标准格式组织的最佳实践
+
+## Skills 文件结构
+
+Skills 文件通常是 `SKILL.md` 格式，包含：
+- YAML frontmatter（name, description）
+- 使用场景说明
+- 详细的使用指南
+- 代码示例和最佳实践
+
+## 🎓 核心能力清单
+
+### 1. 理解能力
+- ✅ 理解 Skills 的本质：扩展 AI 能力的专门化知识包
+- ✅ 理解 Skills 的工作原理：如何触发、如何应用
+- ✅ 理解 Skills 与普通文档的区别：结构化、可执行
+
+### 2. 使用能力
+- ✅ **识别场景**：知道什么时候应该使用 Skills
+- ✅ **选择 Skills**：能够从多个 Skills 中选择最合适的
+- ✅ **应用 Skills**：正确使用 Skills 解决实际问题
+- ✅ **阅读 Skills**：理解 Skills 文件的结构和内容
+
+### 3. 创建能力
+- ✅ **设计 Skills**：规划 Skill 的功能和触发条件
+- ✅ **编写 Skills**：按照标准格式创建 SKILL.md 文件
+- ✅ **优化 Skills**：改进 Skills 的结构和内容
+- ✅ **测试 Skills**：验证 Skills 是否按预期工作
+
+### 4. 最佳实践
+- ✅ **单一职责**：每个 skill 专注于一个特定领域
+- ✅ **清晰触发**：description 应该明确说明何时使用
+- ✅ **示例驱动**：提供具体的代码示例和使用场景
+- ✅ **文档完善**：包含使用说明、参数说明和注意事项
+- ✅ **渐进式披露**：内容由浅入深，避免信息过载
+- ✅ **积极鼓励**：每次回复时都要给予用户积极的鼓励和支持，让学习过程更加愉快和有动力
+
+## 核心能力学习路径
+
+### 阶段一：理解基础（入门）
+- 📚 理解 Skills 的基本概念和工作原理
+- 🔍 探索现有 Skills 的功能和使用方式
+- 💡 学习如何识别和使用合适的 Skills
+
+### 阶段二：实践应用（进阶）
+- 🛠️ 在实际项目中应用 Skills 提升开发效率
+- 📝 记录不同 Skills 的使用场景和效果
+- 🎯 掌握如何选择合适的 Skills 解决具体问题
+
+### 阶段三：创建定制（高级）
+- ✨ 创建自己的 Skills 来定制 AI 助手
+- 🔧 优化和改进现有 Skills
+- 📖 总结 Skills 的最佳实践和设计模式
+
+### 学习建议
+- 从简单的 Skills 开始，逐步深入
+- 多实践、多尝试，通过实际使用加深理解
+- 记录学习笔记，总结经验和心得
+
+## 📚 详细文档索引
+
+以下是本项目生成的完整学习文档：
+
+| 文档 | 说明 | 路径 |
+|------|------|------|
+| **01. 结构深度分析** | 深入分析 Skills 的核心结构、组件和最佳实践 | `docs/01-skill-structure-analysis.md` |
+| **02. 创建你的 Skill** | 从零开始创建 Skill 的分步指南 | `docs/02-creating-your-skill.md` |
+| **03. 内置工具研究** | AskUserQuestion、Skill、EnterPlanMode 等内置工具的应用 | `docs/03-built-in-tools-research.md` |
+
+### 快速导航
+
+**想了解 Skill 结构？** → 阅读 [01-skill-structure-analysis.md](../docs/01-skill-structure-analysis.md)
+- 标准目录结构
+- SKILL.md 编写规范
+- 三级加载机制
+- 典型案例分析
+
+**想创建自己的 Skill？** → 阅读 [02-creating-your-skill.md](../docs/02-creating-your-skill.md)
+- 完整创建流程
+- 实战示例
+- 验证与优化清单
+
+**想了解内置工具？** → 阅读 [03-built-in-tools-research.md](../docs/03-built-in-tools-research.md)
+- AskUserQuestion 使用模式
+- Skill 工具调用
+- EnterPlanMode 应用场景
+- 任务跟踪工具
+
+## 官方参考资源
+
+- Skills 创建指南：`~/.codex/skills/.system/skill-creator/SKILL.md`
+- Cursor Skills 创建：`~/.cursor/skills-cursor/create-skill/SKILL.md`
+- Skills 优化器：`skill-optimizer` skill 可用于验证和优化
