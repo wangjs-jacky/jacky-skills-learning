@@ -1,4 +1,4 @@
-# Weekly Report Generator Skill Example
+# Weekly Report Generator Skill Example2
 
 > 这是一个完整的 Skill 示例，展示如何使用 `assets/` 目录
 

@@ -1,43 +1,48 @@
 ---
 name: weekly-report-generator
-description: Generate structured weekly reports in Markdown format using company template. Use when user asks to create a weekly report, summarize weekly work, or generate status updates.
+description: 按公司模板生成结构化周报（Markdown）。在用户要求写周报、总结本周工作或生成状态汇报时使用。
 ---
 
-# Weekly Report Generator
+# 周报生成器
 
-Generate professional weekly reports using the company template.
+使用公司模板生成规范的周报。
 
-## Quick Start
+## 快速开始
 
-Ask user for:
-1. **Week number/date**: Which week to report?
-2. **Work items**: What was accomplished this week?
-3. **Next plans**: What's planned for next week?
+向用户确认：
+1. **周数/日期**：要汇报的是哪一周？
+2. **工作项**：本周完成了什么？
+3. **下周计划**：下周计划做什么？
 
-Then generate report using the template.
+然后按模板生成周报。
 
-## Workflow
+## 工作流
 
-1. Collect information from user
-2. Copy template from `assets/weekly-report-template.md`
-3. Fill in the template sections:
-   - Week number
-   - Completed work items
-   - Work in progress
-   - Next week plans
-   - Blockers/issues
-4. Output to `output/weekly-report-week-XX.md`
+1. 向用户收集信息
+2. 从 `assets/weekly-report-template.md` 复制模板
+3. 填写模板各节：
+   - 周数
+   - 已完成工作项
+   - 进行中工作
+   - 下周计划
+   - 阻塞/问题
+4. 输出到 `output/weekly-report-week-XX.md`
 
-## Template Structure
+## 模板结构
 
-The template has these sections:
-- **Overview**: Week number and dates
-- **Completed**: Work items finished this week
-- **In Progress**: Ongoing work
-- **Next Week**: Planned work
-- **Blockers**: Any issues or blockers
+模板包含以下部分：
+- **Overview（概述）**：周数与日期
+- **Completed（已完成）**：本周完成的工作项
+- **In Progress（进行中）**：当前进行中的工作
+- **Next Week（下周计划）**：计划中的工作
+- **Blockers（阻塞与问题）**：遇到的问题或阻塞
 
-## Resources
+## 用户笔记 / 上下文
 
-- `assets/weekly-report-template.md`: Company report template
-- `examples/`: Sample filled reports for reference
+用户提供的日程或上下文（如「本周 3–4 点我在吃饭」）记录在 **`notes/weekly-context.md`**。生成周报时可参考该文件，用于补充或解释时间安排。
+
+## 资源
+
+- `assets/weekly-report-template.md`：公司周报模板
+- `examples/`：已填写示例，供参考
+- `notes/weekly-context.md`：本周上下文/笔记，生成周报时参考
